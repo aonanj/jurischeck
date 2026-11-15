@@ -1,11 +1,11 @@
 Metadata-Version: 2.4
-Name: citation-verifier
+Name: jurischeck
 Version: 0.1.0
 Summary: A tool for verifying legal citations in briefs, memos, and other court filings
 Author: Phaethon Order LLC
 License: Proprietary - See LICENSE
-Project-URL: Homepage, https://github.com/aonanj/citation-verifier
-Project-URL: Repository, https://github.com/aonanj/citation-verifier
+Project-URL: Homepage, https://github.com/aonanj/jurischeck
+Project-URL: Repository, https://github.com/aonanj/jurischeck
 Keywords: legal,citations,verification,court,documents
 Classifier: Development Status :: 3 - Alpha
 Classifier: Intended Audience :: Legal Industry
@@ -405,8 +405,8 @@ python -m eval.run_eval normalize-extract [--runs N] [--fixture NAME ...]       
 ## Deployment
 The backend is containerized using Docker for easy deployment:
 ```bash
-docker build -t citation-verifier .
-docker run -p 8000:8000 --env-file .env citation-verifier
+docker build -t jurischeck .
+docker run -p 8000:8000 --env-file .env jurischeck
 ```
 The Dockerfile uses Python 3.13-slim, installs Tesseract OCR, and exposes port 8000. The `PORT` environment variable can be configured for cloud deployments (e.g., Render, Railway).
 

@@ -1,5 +1,5 @@
 {
-  "name": "citation-verifier-word-taskpane",
+  "name": "jurischeck-word-taskpane",
   "version": "0.1.0",
   "private": true,
   "type": "module",

@@ -4,27 +4,27 @@ annotated-doc==0.0.5
     # via fastapi
 annotated-types==0.8.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   pydantic
 anyio==4.15.1
     # via
-    #   citation-verifier
+    #   jurischeck
     #   httpx2
     #   openai
     #   starlette
 boto3==1.43.103
-    # via citation-verifier
+    # via jurischeck
 botocore==1.43.103
     # via
     #   boto3
     #   s3transfer
 build==1.6.1
     # via
-    #   citation-verifier
+    #   jurischeck
     #   pip-tools
 certifi==2026.7.22
     # via
-    #   citation-verifier
+    #   jurischeck
     #   requests
 cffi==2.1.1 ; platform_python_implementation != 'PyPy'
     # via cryptography
@@ -34,14 +34,14 @@ charset-normalizer==3.5.1
     #   requests
 click==8.5.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   pip-tools
     #   uvicorn
 colorama==0.4.6 ; os_name == 'nt'
     # via build
 courts-db==0.10.27
     # via
-    #   citation-verifier
+    #   jurischeck
     #   eyecite
 cryptography==50.0.1
     # via
@@ -50,40 +50,40 @@ cryptography==50.0.1
 defusedxml==0.7.1
     # via fpdf2
 docx2python==3.7.1
-    # via citation-verifier
+    # via jurischeck
 ecdsa==0.19.2
     # via python-jose
 eyecite==2.7.8
-    # via citation-verifier
+    # via jurischeck
 fast-diff-match-patch==2.1.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   eyecite
 fastapi==0.141.1
-    # via citation-verifier
+    # via jurischeck
 fonttools==4.66.0
     # via fpdf2
 fpdf2==2.8.8
     # via ocrmypdf
 h11==0.16.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   httpcore2
     #   uvicorn
 httpcore2==2.12.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   httpx2
 httpx2==2.12.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   openai
 httpx2-jsfetch==1.0 ; sys_platform == 'emscripten'
     # via httpx2
 idna==3.20
     # via
     #   anyio
-    #   citation-verifier
+    #   jurischeck
     #   httpx2
     #   requests
 img2pdf==0.6.3
@@ -96,7 +96,7 @@ jmespath==1.1.0
     #   botocore
 lxml==6.1.3
     # via
-    #   citation-verifier
+    #   jurischeck
     #   docx2python
     #   eyecite
     #   pikepdf
@@ -109,22 +109,22 @@ mdurl==0.1.2
     # via markdown-it-py
 numpy==2.5.3
     # via
-    #   citation-verifier
+    #   jurischeck
     #   pandas
 ocrmypdf==17.12.1
-    # via citation-verifier
+    # via jurischeck
 openai==3.19.2
-    # via citation-verifier
+    # via jurischeck
 packaging==26.3
     # via
     #   build
-    #   citation-verifier
+    #   jurischeck
     #   ocrmypdf
     #   pikepdf
     #   pytesseract
     #   wheel
 pandas==3.0.6
-    # via citation-verifier
+    # via jurischeck
 paragraphs==1.0.1
     # via docx2python
 pdfminer-six==20260107
@@ -132,7 +132,7 @@ pdfminer-six==20260107
     #   ocrmypdf
     #   pdfplumber
 pdfplumber==0.11.10
-    # via citation-verifier
+    # via jurischeck
 pikepdf==10.14.0
     # via
     #   img2pdf
@@ -148,16 +148,16 @@ pillow==12.3.0
 pip==26.2.1
     # via pip-tools
 pip-tools==7.6.1
-    # via citation-verifier
+    # via jurischeck
 pluggy==1.6.0
     # via ocrmypdf
 psycopg==3.3.6
-    # via citation-verifier
+    # via jurischeck
 psycopg-binary==3.3.6
-    # via citation-verifier
+    # via jurischeck
 pyahocorasick==2.3.1
     # via
-    #   citation-verifier
+    #   jurischeck
     #   eyecite
 pyasn1==0.6.4
     # via
@@ -167,56 +167,56 @@ pycparser==3.0 ; implementation_name != 'PyPy' and platform_python_implementatio
     # via cffi
 pydantic==2.13.5
     # via
-    #   citation-verifier
+    #   jurischeck
     #   fastapi
     #   ocrmypdf
     #   openai
 pydantic-core==2.46.5
     # via
-    #   citation-verifier
+    #   jurischeck
     #   pydantic
 pygments==2.21.0
     # via rich
 pymupdf==1.28.2
-    # via citation-verifier
+    # via jurischeck
 pypdf==6.19.0
-    # via citation-verifier
+    # via jurischeck
 pypdfium2==5.13.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   ocrmypdf
     #   pdfplumber
 pyproject-hooks==1.3.3
     # via
     #   build
-    #   citation-verifier
+    #   jurischeck
     #   pip-tools
 pytesseract==0.3.13
-    # via citation-verifier
+    # via jurischeck
 python-dateutil==2.9.0.post0
     # via
     #   botocore
-    #   citation-verifier
+    #   jurischeck
     #   pandas
 python-docx==1.2.0
-    # via citation-verifier
+    # via jurischeck
 python-dotenv==1.2.3
-    # via citation-verifier
+    # via jurischeck
 python-jose==3.5.0
-    # via citation-verifier
+    # via jurischeck
 python-multipart==0.0.32
-    # via citation-verifier
+    # via jurischeck
 pytz==2026.4
-    # via citation-verifier
+    # via jurischeck
 rapidfuzz==3.14.6
-    # via citation-verifier
+    # via jurischeck
 regex==2026.9.10
     # via
-    #   citation-verifier
+    #   jurischeck
     #   eyecite
 reporters-db==3.2.66
     # via
-    #   citation-verifier
+    #   jurischeck
     #   eyecite
 requests==2.34.2
     # via stripe
@@ -228,25 +228,25 @@ s3transfer==0.19.2
     # via boto3
 setuptools==84.0.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   pip-tools
 six==1.17.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   ecdsa
     #   python-dateutil
 sniffio==1.3.1
     # via
-    #   citation-verifier
+    #   jurischeck
     #   openai
 sqlalchemy==2.1.1
-    # via citation-verifier
+    # via jurischeck
 starlette==1.7.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   fastapi
 stripe==15.6.1
-    # via citation-verifier
+    # via jurischeck
 truststore==0.10.4
     # via
     #   httpcore2
@@ -254,7 +254,7 @@ truststore==0.10.4
 typing-extensions==4.16.0
     # via
     #   anyio
-    #   citation-verifier
+    #   jurischeck
     #   docx2python
     #   fastapi
     #   openai
@@ -266,12 +266,12 @@ typing-extensions==4.16.0
     #   typing-inspection
 typing-inspection==0.4.4
     # via
-    #   citation-verifier
+    #   jurischeck
     #   fastapi
     #   pydantic
 tzdata==2026.4
     # via
-    #   citation-verifier
+    #   jurischeck
     #   pandas
     #   psycopg
 uharfbuzz==0.56.2
@@ -281,10 +281,10 @@ urllib3==2.8.0
     #   botocore
     #   requests
 uvicorn==0.54.0
-    # via citation-verifier
+    # via jurischeck
 werkzeug==3.1.8
-    # via citation-verifier
+    # via jurischeck
 wheel==0.48.0
     # via
-    #   citation-verifier
+    #   jurischeck
     #   pip-tools

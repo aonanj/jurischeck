@@ -372,8 +372,8 @@ python -m eval.run_eval normalize-extract [--runs N] [--fixture NAME ...]       
 ## Deployment
 The backend is containerized using Docker for easy deployment:
 ```bash
-docker build -t citation-verifier .
-docker run -p 8000:8000 --env-file .env citation-verifier
+docker build -t jurischeck .
+docker run -p 8000:8000 --env-file .env jurischeck
 ```
 The Dockerfile uses Python 3.13-slim, installs Tesseract OCR, and exposes port 8000. The `PORT` environment variable can be configured for cloud deployments (e.g., Render, Railway).
 

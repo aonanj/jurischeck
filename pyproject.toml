@@ -3,7 +3,7 @@ requires = ["setuptools>=80.9.0", "wheel>=0.45.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "citation-verifier"
+name = "jurischeck"
 version = "0.1.0"
 description = "A tool for verifying legal citations in briefs, memos, and other court filings"
 readme = "README.md"
@@ -84,8 +84,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/aonanj/citation-verifier"
-Repository = "https://github.com/aonanj/citation-verifier"
+Homepage = "https://github.com/aonanj/jurischeck"
+Repository = "https://github.com/aonanj/jurischeck"
 
 [tool.setuptools]
 packages = ["svc", "svc.normalization", "utils", "verifiers"]

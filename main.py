@@ -117,7 +117,7 @@ FRONTEND_BASE_URL = os.getenv("FRONTEND_BASE_URL", "https://www.jurischeck.com")
 if STRIPE_SECRET_KEY:
     stripe.api_key = STRIPE_SECRET_KEY
 
-app = FastAPI(title="citation-verifier", version="0.1.0")
+app = FastAPI(title="jurischeck", version="0.1.0")
 
 app.add_middleware(
     CORSMiddleware,

@@ -52,8 +52,8 @@ Prototype Office task pane that packages the current Word document as a base64 `
 1. **Prepare the shared-folder manifest (macOS build 16.68+):**
    ```bash
    mkdir -p ~/Library/Containers/com.microsoft.Word/Data/Documents/wef
-   cp /Users/alexo/Projects/citation-verifier/addons/word-taskpane/manifest.dev.xml \
-      ~/Library/Containers/com.microsoft.Word/Data/Documents/wef/citation-verifier.xml
+   cp /Users/alexo/Projects/jurischeck/addons/word-taskpane/manifest.dev.xml \
+      ~/Library/Containers/com.microsoft.Word/Data/Documents/wef/jurischeck.xml
    ```
    (On Windows, copy to `%LOCALAPPDATA%\Microsoft\Office\16.0\WEF\` instead.)
 2. Start Word and open any document (preferably a copy; the add-in sends the full contents to the backend).
