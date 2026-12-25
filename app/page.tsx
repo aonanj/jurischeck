@@ -61,8 +61,10 @@ const NEWS_ITEMS = [
 const FAQ_ITEMS = [
   {
     question: 'What is JurisCheck?',
-    answer:
-      'JurisCheck is a highly accurate, robust, and accessible service that automates the verification process necessary for ensuring the accuracy of citations in memos, briefs, articles, and other legal-related documents. A tool that instantly eliminates the tedium of manual verification, JurisCheck ensures that all citations in a document are authentic and properly cited, providing a simple solution for reviewing attorneys, law review editors, law school professors and TAs, and anyone using AI for drafting.',
+    answer: (
+      <>JurisCheck is a highly accurate, robust, and accessible service that automates the verification process necessary for ensuring the accuracy of citations in memos, briefs, articles, and other legal-related documents. See {' '}<a href="https://legaltechdigest.com/news/new-tools-verify-legal-citations-to-combat-ai-errors-in-briefs">New Tools Verify Legal Citations to Combat AI Errors in Briefs</a> and {' '}<a href="https://lawyersmutualnc.com/article/trust-but-verify-a-tool-for-catching-ai-hallucinations/">Trust, But Verify: A Tool for Catching AI Hallucinations</a>.
+      </>
+    ),
   },
   {
     question: 'What types of citations does JurisCheck verify?',
@@ -606,9 +608,9 @@ function HomePageContent() {
 
           <div className={styles.heroBody}>
             <p>
-              JurisCheck is a full-stack tool that verifies legal citations in briefs, memos, legal journal articles,
-              law review notes, and other documents citing state and federal case law and statutes,
-              academic and professional journals and periodicals, secondary legal sources, and similar authorities. 
+              JurisCheck is a legal tech web service that verifies citations in briefs, memos, journal articles,
+              law review notes, and other documents that include Bluebook citations to state and federal case law and statutes,
+              academic and professional journals and periodicals, secondary legal authorities, and other sources. 
             </p>
           </div>
           <div className={styles.authActions}>
