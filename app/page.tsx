@@ -62,7 +62,7 @@ const FAQ_ITEMS = [
   {
     question: 'What is JurisCheck?',
     answer: (
-      <>JurisCheck is a highly accurate, robust, and accessible service that automates the verification process necessary for ensuring the accuracy of citations in memos, briefs, articles, and other legal-related documents. See {' '}<a href="https://legaltechdigest.com/news/new-tools-verify-legal-citations-to-combat-ai-errors-in-briefs">New Tools Verify Legal Citations to Combat AI Errors in Briefs</a> and {' '}<a href="https://lawyersmutualnc.com/article/trust-but-verify-a-tool-for-catching-ai-hallucinations/">Trust, But Verify: A Tool for Catching AI Hallucinations</a>.
+      <>JurisCheck is a highly accurate, robust, and accessible service that automates the verification process necessary for ensuring the accuracy of citations in memos, briefs, articles, and other legal-related documents. See {' '}<a href="https://legaltechdigest.com/news/new-tools-verify-legal-citations-to-combat-ai-errors-in-briefs" target="_blank" rel="noopener noreferrer">New Tools Verify Legal Citations to Combat AI Errors in Briefs</a> and {' '}<a href="https://lawyersmutualnc.com/article/trust-but-verify-a-tool-for-catching-ai-hallucinations/" target="_blank" rel="noopener noreferrer">Trust, But Verify: A Tool for Catching AI Hallucinations</a>.
       </>
     ),
   },
@@ -84,7 +84,7 @@ const FAQ_ITEMS = [
     question: 'What makes JurisCheck better than other citation verification tools, such as CiteSure.com?',
     answer: (
     <>
-      JurisCheck is designed with an intuitive interface that avoids rigid and tedious requirements for use: simply upload an (unmodified) document to verify its citations. A robust extraction algorithm identifies citations without requiring strict rule conformance or manual setup. Verification results are displayed both inline in the original document and as a separate report, with auditable details for each verification result. Recently, JurisCheck was ranked above similar services offered by WestLaw and Lexis:{' '}<a href="https://www.nexlaw.ai/blog/best-ai-tools-verify-legal-citations-2026">Best AI Tools That Verify Legal Citations in 2026 (Ranked for US Litigators)</a>.
+      JurisCheck is designed with an intuitive interface that avoids rigid and tedious requirements for use: simply upload an (unmodified) document to verify its citations. A robust extraction algorithm identifies citations without requiring strict rule conformance or manual setup. Verification results are displayed both inline in the original document and as a separate report, with auditable details for each verification result. Recently, JurisCheck was ranked above similar services offered by WestLaw and Lexis:{' '}<a href="https://www.nexlaw.ai/blog/best-ai-tools-verify-legal-citations-2026" target="_blank" rel="noopener noreferrer">Best AI Tools That Verify Legal Citations in 2026 (Ranked for US Litigators)</a>.
     </>  
     ),
   },
